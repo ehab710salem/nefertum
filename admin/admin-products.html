@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Products – Nefertum</title>
+    <link rel="icon" href="../images/lotus-icon.png">
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+<div class="sidebar">
+    <ul>
+        <li><a href="admin-dashboard.html">Dashboard</a></li>
+        <li class="active"><a href="admin-products.html">Manage Products</a></li>
+        <li><a href="admin-orders.html">Manage Orders</a></li>
+        <li><a href="admin-login.html">Logout</a></li>
+    </ul>
+</div>
+
+<div class="main-content">
+    <h1>Manage Products</h1>
+
+    <form id="productForm">
+        <input type="text" id="name" placeholder="Product Name">
+        <input type="number" id="price" placeholder="Price (EGP)">
+        <input type="number" id="stock" placeholder="Stock">
+        <button type="button" id="addProductBtn">Add Product</button>
+    </form>
+
+    <table id="productTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

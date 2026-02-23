@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout – Nefertum</title>
+    <link rel="icon" href="lotus-icon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="images/Lotus-icon.jpg" alt="Nefertum Logo">
+        <div class="logo-text">
+            <span class="en-title">Nefertum</span>
+            <span class="ar-title">The Fragrance of Pharaoh’s Flowers</span>
+        </div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">All Flowers</a>
+        <a href="cart.html">Shopping Cart</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="featured" style="max-width:520px; margin:auto;">
+    <h2>Checkout</h2>
+    <form style="display:flex;flex-direction:column;gap:18px;font-family:var(--ar-font);">
+        <label>Full Name
+            <input type="text" required style="width:100%;padding:7px;border-radius:6px;border:1px solid #ccc;">
+        </label>
+        <label>Phone Number
+            <input type="tel" required style="width:100%;padding:7px;border-radius:6px;border:1px solid #ccc;">
+        </label>
+        <label>Full Address
+            <input type="text" required style="width:100%;padding:7px;border-radius:6px;border:1px solid #ccc;">
+        </label>
+        <label>Payment Method
+            <select style="width:100%;padding:7px;border-radius:6px;">
+                <option>Cash on Delivery</option>
+                <option>Credit / Debit Card</option>
+            </select>
+        </label>
+        <button type="submit" class="primary-btn">Place Order</button>
+    </form>
+</section>
+
+<footer>
+    <p>All rights reserved © Nefertum 2025</p>
+</footer>
+<script src="main.js"></script>
+
+</body>
+</html>

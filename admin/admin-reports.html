@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sales Reports – Nefertum</title>
+  <link rel="icon" href="../images/lotus-icon.png">
+  <link rel="stylesheet" href="admin-style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <div class="admin-logo">
+    <img src="../images/lotus-logo.svg" alt="Nefertum Logo">
+    <div><span>Nefertum</span></div>
+  </div>
+  <ul>
+    <li><a href="admin-dashboard.html">Dashboard</a></li>
+    <li><a href="admin-products.html">Manage Products</a></li>
+    <li><a href="admin-orders.html">Manage Orders</a></li>
+    <li class="active"><a href="admin-reports.html">Reports & Sales</a></li>
+    <li><a href="admin-login.html">Logout</a></li>
+  </ul>
+</div>
+
+<!-- Main Content -->
+<div class="main-content">
+  <header>
+    <h1>Sales Reports & Performance</h1>
+    <div class="admin-user">Administrator</div>
+  </header>
+
+  <section class="overview">
+    <div class="card">
+      <h3>Total Sales (EGP)</h3>
+      <div class="num" id="totalSales">12,350</div>
+    </div>
+    <div class="card">
+      <h3>Total Orders</h3>
+      <div class="num" id="totalOrders">142</div>
+    </div>
+    <div class="card">
+      <h3>Best Seller</h3>
+      <div class="num" id="bestSeller">Lotus Flower</div>
+    </div>
+  </section>
+
+  <section style="margin-top: 40px;">
+    <h2>Monthly Sales Chart</h2>
+    <canvas id="salesChart" width="400" height="200"></canvas>
+  </section>
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
